@@ -1,0 +1,22 @@
+# Never commit keys, secrets or real deployment values.
+# Real config lives on each machine (600 permissions); the repo holds *.example files only.
+*.key
+*.pem
+*.age
+id_*
+*.conf
+!*.example.conf
+.env
+.env.*
+config.toml
+secrets/
+private/
+
+# Build and runtime output
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+*.log
+staging/
